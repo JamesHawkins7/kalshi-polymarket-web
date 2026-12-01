@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:07:01Z",
+ "updated": "2026-12-01T22:07:00Z",
  "period_start": "2026-10-30T14:55:53Z",
  "note": "Paper trading only. Hypothetical P&L in USD since the ledgers were last reset.",
  "strategies": [
@@ -10,10 +10,10 @@
    "realized": 1.35,
    "unrealized": 0.0,
    "open": 20,
-   "closed": 353,
+   "closed": 354,
    "wins": 4,
    "losses": 2,
-   "flat": 347,
+   "flat": 348,
    "win_rate": 0.6667,
    "avg_trade": 0.0,
    "avg_win": 1.87,
@@ -40,27 +40,27 @@
   {
    "label": "Mira",
    "status": "active",
-   "pnl": 10.28,
-   "realized": 10.28,
+   "pnl": 9.12,
+   "realized": 9.12,
    "unrealized": 0.0,
    "open": 15,
-   "closed": 107,
+   "closed": 108,
    "wins": 52,
-   "losses": 41,
+   "losses": 42,
    "flat": 14,
-   "win_rate": 0.5591,
-   "avg_trade": 0.1,
+   "win_rate": 0.5532,
+   "avg_trade": 0.08,
    "avg_win": 1.14,
    "avg_loss": -1.2,
-   "profit_factor": 1.21
+   "profit_factor": 1.18
   },
   {
    "label": "Rasalhague",
    "status": "active",
-   "pnl": -83.42,
+   "pnl": -83.44,
    "realized": -41.87,
-   "unrealized": -41.55,
-   "open": 6,
+   "unrealized": -41.57,
+   "open": 5,
    "closed": 14,
    "wins": 3,
    "losses": 11,
@@ -91,13 +91,13 @@
   {
    "label": "Sirius",
    "status": "active",
-   "pnl": -3176.67,
-   "realized": -3176.67,
+   "pnl": -3185.3,
+   "realized": -3185.3,
    "unrealized": 0.0,
    "open": 60,
-   "closed": 1736,
-   "wins": 1246,
-   "losses": 393,
+   "closed": 1740,
+   "wins": 1249,
+   "losses": 394,
    "flat": 97,
    "win_rate": 0.7602,
    "avg_trade": -1.83,
@@ -300,8 +300,8 @@
   {
    "d": "2026-12-01",
    "Eltanin": 0.0,
-   "Mira": 8.82,
-   "Sirius": -284.5,
+   "Mira": 7.66,
+   "Sirius": -293.13,
    "Rasalhague": -0.65,
    "Kochab": -4.9
   }
@@ -8002,6 +8002,16 @@
    "Zosma": 0.0,
    "Regulus": 1.25,
    "Rasalhague": -83.42,
+   "Kochab": -127.01
+  },
+  {
+   "t": "2026-12-01T22:07:00Z",
+   "Eltanin": 1.35,
+   "Mira": 9.12,
+   "Sirius": -3185.3,
+   "Zosma": 0.0,
+   "Regulus": 1.25,
+   "Rasalhague": -83.44,
    "Kochab": -127.01
   }
  ]
