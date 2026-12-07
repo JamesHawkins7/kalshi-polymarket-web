@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:07:37Z",
+ "updated": "2026-12-07T01:07:47Z",
  "period_start": "2026-10-30T14:55:53Z",
  "note": "Paper trading only. Hypothetical P&L in USD since the ledgers were last reset.",
  "strategies": [
@@ -9264,6 +9264,16 @@
   },
   {
    "t": "2026-12-07T00:07:37Z",
+   "Eltanin": 0.0,
+   "Mira": 1.73,
+   "Sirius": -4548.07,
+   "Zosma": 0.0,
+   "Regulus": 1.25,
+   "Rasalhague": -90.29,
+   "Kochab": -149.3
+  },
+  {
+   "t": "2026-12-07T01:07:47Z",
    "Eltanin": 0.0,
    "Mira": 1.73,
    "Sirius": -4548.07,
