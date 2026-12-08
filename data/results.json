@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:07:21Z",
+ "updated": "2026-12-08T00:07:36Z",
  "period_start": "2026-10-30T14:55:53Z",
  "note": "Paper trading only. Hypothetical P&L in USD since the ledgers were last reset.",
  "strategies": [
@@ -57,9 +57,9 @@
   {
    "label": "Rasalhague",
    "status": "active",
-   "pnl": -90.25,
+   "pnl": -90.14,
    "realized": -83.87,
-   "unrealized": -6.39,
+   "unrealized": -6.27,
    "open": 3,
    "closed": 20,
    "wins": 3,
@@ -94,7 +94,7 @@
    "pnl": -4798.8,
    "realized": -4798.8,
    "unrealized": 0.0,
-   "open": 48,
+   "open": 58,
    "closed": 2396,
    "wins": 1702,
    "losses": 585,
@@ -9507,6 +9507,16 @@
    "Zosma": 0.0,
    "Regulus": 1.25,
    "Rasalhague": -90.25,
+   "Kochab": -159.17
+  },
+  {
+   "t": "2026-12-08T00:07:36Z",
+   "Eltanin": -1.49,
+   "Mira": 1.73,
+   "Sirius": -4798.8,
+   "Zosma": 0.0,
+   "Regulus": 1.25,
+   "Rasalhague": -90.14,
    "Kochab": -159.17
   }
  ]
