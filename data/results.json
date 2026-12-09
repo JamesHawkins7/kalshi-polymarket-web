@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:07:25Z",
+ "updated": "2026-12-09T01:07:40Z",
  "period_start": "2026-10-30T14:55:53Z",
  "note": "Paper trading only. Hypothetical P&L in USD since the ledgers were last reset.",
  "strategies": [
@@ -91,19 +91,19 @@
   {
    "label": "Sirius",
    "status": "active",
-   "pnl": -5211.09,
-   "realized": -5211.09,
+   "pnl": -5210.05,
+   "realized": -5210.05,
    "unrealized": 0.0,
-   "open": 42,
-   "closed": 2531,
-   "wins": 1784,
-   "losses": 632,
+   "open": 33,
+   "closed": 2550,
+   "wins": 1802,
+   "losses": 633,
    "flat": 115,
-   "win_rate": 0.7384,
-   "avg_trade": -2.06,
+   "win_rate": 0.74,
+   "avg_trade": -2.04,
    "avg_win": 0.45,
    "avg_loss": -9.52,
-   "profit_factor": 0.13
+   "profit_factor": 0.14
   },
   {
    "label": "Zosma",
@@ -357,6 +357,10 @@
    "Sirius": -412.29,
    "Rasalhague": -1.45,
    "Kochab": -4.43
+  },
+  {
+   "d": "2026-12-09",
+   "Sirius": 1.04
   }
  ],
  "history": [
@@ -9762,6 +9766,16 @@
    "Eltanin": -1.49,
    "Mira": 2.79,
    "Sirius": -5211.09,
+   "Zosma": 0.0,
+   "Regulus": 1.25,
+   "Rasalhague": -90.23,
+   "Kochab": -163.6
+  },
+  {
+   "t": "2026-12-09T01:07:40Z",
+   "Eltanin": -1.49,
+   "Mira": 2.79,
+   "Sirius": -5210.05,
    "Zosma": 0.0,
    "Regulus": 1.25,
    "Rasalhague": -90.23,
