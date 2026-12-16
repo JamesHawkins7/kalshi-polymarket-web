@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:07:02Z",
+ "updated": "2026-12-16T16:07:17Z",
  "period_start": "2026-10-30T14:55:53Z",
  "note": "Paper trading only. Hypothetical P&L in USD since the ledgers were last reset.",
  "strategies": [
@@ -23,16 +23,16 @@
   {
    "label": "Kochab",
    "status": "active",
-   "pnl": -195.83,
-   "realized": -195.83,
+   "pnl": -201.08,
+   "realized": -201.08,
    "unrealized": 0.0,
-   "open": 16,
-   "closed": 542,
+   "open": 24,
+   "closed": 544,
    "wins": 135,
-   "losses": 407,
+   "losses": 409,
    "flat": 0,
-   "win_rate": 0.2491,
-   "avg_trade": -0.36,
+   "win_rate": 0.2482,
+   "avg_trade": -0.37,
    "avg_win": 4.9,
    "avg_loss": -2.11,
    "profit_factor": 0.77
@@ -57,9 +57,9 @@
   {
    "label": "Rasalhague",
    "status": "active",
-   "pnl": -120.84,
+   "pnl": -120.74,
    "realized": -102.08,
-   "unrealized": -18.76,
+   "unrealized": -18.67,
    "open": 3,
    "closed": 24,
    "wins": 4,
@@ -91,15 +91,15 @@
   {
    "label": "Sirius",
    "status": "active",
-   "pnl": -6420.51,
-   "realized": -6420.51,
+   "pnl": -6502.73,
+   "realized": -6502.73,
    "unrealized": 0.0,
-   "open": 60,
-   "closed": 3228,
-   "wins": 2324,
-   "losses": 783,
+   "open": 45,
+   "closed": 3263,
+   "wins": 2349,
+   "losses": 793,
    "flat": 121,
-   "win_rate": 0.748,
+   "win_rate": 0.7476,
    "avg_trade": -1.99,
    "avg_win": 0.45,
    "avg_loss": -9.53,
@@ -127,8 +127,8 @@
  "expected": [
   {
    "label": "Kochab",
-   "open": 16,
-   "ev_open": 57.07
+   "open": 24,
+   "ev_open": 76.05
   },
   {
    "label": "Regulus",
@@ -407,8 +407,8 @@
   {
    "d": "2026-12-16",
    "Mira": 0.0,
-   "Sirius": -16.63,
-   "Kochab": -13.34
+   "Sirius": -98.85,
+   "Kochab": -18.59
   }
  ],
  "history": [
@@ -11648,6 +11648,16 @@
    "Regulus": 1.25,
    "Rasalhague": -120.84,
    "Kochab": -195.83
+  },
+  {
+   "t": "2026-12-16T16:07:17Z",
+   "Eltanin": -1.49,
+   "Mira": -4.26,
+   "Sirius": -6502.73,
+   "Zosma": 0.0,
+   "Regulus": 1.25,
+   "Rasalhague": -120.74,
+   "Kochab": -201.08
   }
  ]
 }
