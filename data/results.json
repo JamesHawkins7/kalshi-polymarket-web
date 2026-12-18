@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:07:52Z",
+ "updated": "2026-12-18T16:07:14Z",
  "period_start": "2026-10-30T14:55:53Z",
  "note": "Paper trading only. Hypothetical P&L in USD since the ledgers were last reset.",
  "strategies": [
@@ -23,15 +23,15 @@
   {
    "label": "Kochab",
    "status": "active",
-   "pnl": -190.38,
-   "realized": -190.38,
+   "pnl": -186.08,
+   "realized": -186.08,
    "unrealized": 0.0,
-   "open": 16,
-   "closed": 570,
-   "wins": 144,
-   "losses": 426,
+   "open": 24,
+   "closed": 572,
+   "wins": 145,
+   "losses": 427,
    "flat": 0,
-   "win_rate": 0.2526,
+   "win_rate": 0.2535,
    "avg_trade": -0.33,
    "avg_win": 4.92,
    "avg_loss": -2.11,
@@ -57,9 +57,9 @@
   {
    "label": "Rasalhague",
    "status": "active",
-   "pnl": -120.38,
+   "pnl": -120.36,
    "realized": -102.08,
-   "unrealized": -18.31,
+   "unrealized": -18.28,
    "open": 3,
    "closed": 24,
    "wins": 4,
@@ -91,16 +91,16 @@
   {
    "label": "Sirius",
    "status": "active",
-   "pnl": -6692.31,
-   "realized": -6692.31,
+   "pnl": -6692.04,
+   "realized": -6692.04,
    "unrealized": 0.0,
-   "open": 3,
-   "closed": 3513,
-   "wins": 2567,
+   "open": 2,
+   "closed": 3514,
+   "wins": 2568,
    "losses": 822,
    "flat": 124,
    "win_rate": 0.7575,
-   "avg_trade": -1.91,
+   "avg_trade": -1.9,
    "avg_win": 0.44,
    "avg_loss": -9.53,
    "profit_factor": 0.15
@@ -127,8 +127,8 @@
  "expected": [
   {
    "label": "Kochab",
-   "open": 16,
-   "ev_open": 51.13
+   "open": 24,
+   "ev_open": 84.12
   },
   {
    "label": "Regulus",
@@ -421,8 +421,8 @@
   {
    "d": "2026-12-18",
    "Mira": -1.39,
-   "Sirius": -45.02,
-   "Kochab": -3.7
+   "Sirius": -44.74,
+   "Kochab": 0.6
   }
  ],
  "history": [
@@ -12142,6 +12142,16 @@
    "Regulus": 1.25,
    "Rasalhague": -120.38,
    "Kochab": -190.38
+  },
+  {
+   "t": "2026-12-18T16:07:14Z",
+   "Eltanin": -2.07,
+   "Mira": -5.24,
+   "Sirius": -6692.04,
+   "Zosma": 0.0,
+   "Regulus": 1.25,
+   "Rasalhague": -120.36,
+   "Kochab": -186.08
   }
  ]
 }
