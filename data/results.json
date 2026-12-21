@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:07:39Z",
+ "updated": "2026-12-21T23:07:52Z",
  "period_start": "2026-10-30T14:55:53Z",
  "note": "Paper trading only. Hypothetical P&L in USD since the ledgers were last reset.",
  "strategies": [
@@ -9,11 +9,11 @@
    "pnl": -2.07,
    "realized": -2.07,
    "unrealized": 0.0,
-   "open": 20,
-   "closed": 661,
+   "open": 15,
+   "closed": 676,
    "wins": 5,
    "losses": 7,
-   "flat": 649,
+   "flat": 664,
    "win_rate": 0.4167,
    "avg_trade": -0.0,
    "avg_win": 1.5,
@@ -43,7 +43,7 @@
    "pnl": -5.24,
    "realized": -5.24,
    "unrealized": 0.0,
-   "open": 0,
+   "open": 1,
    "closed": 183,
    "wins": 74,
    "losses": 76,
@@ -57,9 +57,9 @@
   {
    "label": "Rasalhague",
    "status": "active",
-   "pnl": -118.74,
+   "pnl": -118.93,
    "realized": -114.57,
-   "unrealized": -4.17,
+   "unrealized": -4.36,
    "open": 4,
    "closed": 25,
    "wins": 4,
@@ -91,16 +91,16 @@
   {
    "label": "Sirius",
    "status": "active",
-   "pnl": -6764.99,
-   "realized": -6764.99,
+   "pnl": -6757.89,
+   "realized": -6757.89,
    "unrealized": 0.0,
-   "open": 47,
-   "closed": 3635,
-   "wins": 2674,
+   "open": 43,
+   "closed": 3649,
+   "wins": 2688,
    "losses": 834,
    "flat": 127,
-   "win_rate": 0.7623,
-   "avg_trade": -1.86,
+   "win_rate": 0.7632,
+   "avg_trade": -1.85,
    "avg_win": 0.44,
    "avg_loss": -9.53,
    "profit_factor": 0.15
@@ -436,7 +436,8 @@
   },
   {
    "d": "2026-12-21",
-   "Sirius": -63.1,
+   "Eltanin": 0.0,
+   "Sirius": -56.01,
    "Rasalhague": -12.49,
    "Kochab": -14.02
   }
@@ -12947,6 +12948,16 @@
    "Zosma": 0.0,
    "Regulus": 1.25,
    "Rasalhague": -118.74,
+   "Kochab": -208.93
+  },
+  {
+   "t": "2026-12-21T23:07:52Z",
+   "Eltanin": -2.07,
+   "Mira": -5.24,
+   "Sirius": -6757.89,
+   "Zosma": 0.0,
+   "Regulus": 1.25,
+   "Rasalhague": -118.93,
    "Kochab": -208.93
   }
  ]
