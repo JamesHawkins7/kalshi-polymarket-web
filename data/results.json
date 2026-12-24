@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:07:35Z",
+ "updated": "2026-12-24T15:07:50Z",
  "period_start": "2026-10-30T14:55:53Z",
  "note": "Paper trading only. Hypothetical P&L in USD since the ledgers were last reset.",
  "strategies": [
@@ -10,10 +10,10 @@
    "realized": -3.44,
    "unrealized": 0.0,
    "open": 20,
-   "closed": 722,
+   "closed": 723,
    "wins": 5,
    "losses": 8,
-   "flat": 709,
+   "flat": 710,
    "win_rate": 0.3846,
    "avg_trade": -0.0,
    "avg_win": 1.5,
@@ -23,18 +23,18 @@
   {
    "label": "Kochab",
    "status": "active",
-   "pnl": -225.61,
-   "realized": -225.61,
+   "pnl": -230.51,
+   "realized": -230.51,
    "unrealized": 0.0,
-   "open": 18,
-   "closed": 652,
-   "wins": 162,
-   "losses": 490,
+   "open": 19,
+   "closed": 656,
+   "wins": 163,
+   "losses": 493,
    "flat": 0,
    "win_rate": 0.2485,
    "avg_trade": -0.35,
    "avg_win": 4.96,
-   "avg_loss": -2.1,
+   "avg_loss": -2.11,
    "profit_factor": 0.78
   },
   {
@@ -57,9 +57,9 @@
   {
    "label": "Rasalhague",
    "status": "active",
-   "pnl": -116.68,
+   "pnl": -116.67,
    "realized": -112.62,
-   "unrealized": -4.06,
+   "unrealized": -4.05,
    "open": 4,
    "closed": 26,
    "wins": 5,
@@ -91,15 +91,15 @@
   {
    "label": "Sirius",
    "status": "active",
-   "pnl": -7360.91,
-   "realized": -7360.91,
+   "pnl": -7392.85,
+   "realized": -7392.85,
    "unrealized": 0.0,
-   "open": 55,
-   "closed": 4040,
-   "wins": 2997,
-   "losses": 911,
+   "open": 54,
+   "closed": 4061,
+   "wins": 3014,
+   "losses": 915,
    "flat": 132,
-   "win_rate": 0.7669,
+   "win_rate": 0.7671,
    "avg_trade": -1.82,
    "avg_win": 0.44,
    "avg_loss": -9.52,
@@ -127,8 +127,8 @@
  "expected": [
   {
    "label": "Kochab",
-   "open": 18,
-   "ev_open": 57.79
+   "open": 19,
+   "ev_open": 67.44
   },
   {
    "label": "Regulus",
@@ -459,8 +459,8 @@
   {
    "d": "2026-12-24",
    "Eltanin": 0.0,
-   "Sirius": -82.86,
-   "Kochab": -9.02
+   "Sirius": -114.8,
+   "Kochab": -13.92
   }
  ],
  "history": [
@@ -13610,6 +13610,16 @@
    "Regulus": 1.25,
    "Rasalhague": -116.68,
    "Kochab": -225.61
+  },
+  {
+   "t": "2026-12-24T15:07:50Z",
+   "Eltanin": -3.44,
+   "Mira": -7.04,
+   "Sirius": -7392.85,
+   "Zosma": 0.0,
+   "Regulus": 1.25,
+   "Rasalhague": -116.67,
+   "Kochab": -230.51
   }
  ]
 }
