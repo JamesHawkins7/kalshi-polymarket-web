@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:07:52Z",
+ "updated": "2026-12-27T18:07:52Z",
  "period_start": "2026-11-07T21:07:31Z",
  "note": "Paper trading only. Hypothetical P&L in USD since the ledgers were last reset.",
  "strategies": [
@@ -9,11 +9,11 @@
    "pnl": -8.92,
    "realized": -8.92,
    "unrealized": 0.0,
-   "open": 20,
-   "closed": 783,
+   "open": 16,
+   "closed": 787,
    "wins": 5,
    "losses": 11,
-   "flat": 767,
+   "flat": 771,
    "win_rate": 0.3125,
    "avg_trade": -0.01,
    "avg_win": 1.5,
@@ -40,26 +40,26 @@
   {
    "label": "Mira",
    "status": "active",
-   "pnl": -19.52,
-   "realized": -19.52,
+   "pnl": -19.1,
+   "realized": -19.1,
    "unrealized": 0.0,
-   "open": 2,
-   "closed": 208,
-   "wins": 84,
-   "losses": 89,
+   "open": 0,
+   "closed": 210,
+   "wins": 85,
+   "losses": 90,
    "flat": 35,
-   "win_rate": 0.4855,
+   "win_rate": 0.4857,
    "avg_trade": -0.09,
    "avg_win": 1.24,
-   "avg_loss": -1.39,
-   "profit_factor": 0.84
+   "avg_loss": -1.38,
+   "profit_factor": 0.85
   },
   {
    "label": "Rasalhague",
    "status": "active",
-   "pnl": -117.41,
+   "pnl": -116.99,
    "realized": -112.62,
-   "unrealized": -4.79,
+   "unrealized": -4.37,
    "open": 4,
    "closed": 26,
    "wins": 5,
@@ -92,19 +92,19 @@
    "label": "Sirius",
    "status": "retired",
    "retired_on": "2026-12-27",
-   "pnl": -7614.96,
-   "realized": -7614.96,
+   "pnl": -8051.62,
+   "realized": -8051.62,
    "unrealized": 0.0,
    "open": 28,
    "closed": 4265,
-   "wins": 3186,
-   "losses": 947,
-   "flat": 132,
-   "win_rate": 0.7709,
-   "avg_trade": -1.79,
+   "wins": 3190,
+   "losses": 1075,
+   "flat": 0,
+   "win_rate": 0.7479,
+   "avg_trade": -1.89,
    "avg_win": 0.44,
-   "avg_loss": -9.52,
-   "profit_factor": 0.16
+   "avg_loss": -8.8,
+   "profit_factor": 0.15
   },
   {
    "label": "Zosma",
@@ -147,7 +147,7 @@
   {
    "d": "2026-11-09",
    "Eltanin": 0.0,
-   "Sirius": -257.03,
+   "Sirius": -306.14,
    "Regulus": 1.25,
    "Rasalhague": -36.83,
    "Kochab": -5.63
@@ -156,7 +156,7 @@
    "d": "2026-11-10",
    "Eltanin": 0.0,
    "Mira": 0.8,
-   "Sirius": -155.0,
+   "Sirius": -207.28,
    "Kochab": -24.65
   },
   {
@@ -197,14 +197,14 @@
   {
    "d": "2026-11-16",
    "Eltanin": 0.0,
-   "Sirius": -142.39,
+   "Sirius": -222.32,
    "Kochab": -6.42
   },
   {
    "d": "2026-11-17",
    "Eltanin": 0.0,
    "Mira": -1.04,
-   "Sirius": -328.95,
+   "Sirius": -361.66,
    "Rasalhague": -4.25,
    "Kochab": -23.83
   },
@@ -212,14 +212,14 @@
    "d": "2026-11-18",
    "Eltanin": -1.41,
    "Mira": -8.66,
-   "Sirius": -191.63,
+   "Sirius": -194.39,
    "Kochab": -26.12
   },
   {
    "d": "2026-11-19",
    "Eltanin": 2.87,
    "Mira": 25.82,
-   "Sirius": -226.16,
+   "Sirius": -230.51,
    "Kochab": -22.69
   },
   {
@@ -246,7 +246,7 @@
    "d": "2026-11-23",
    "Eltanin": 0.0,
    "Mira": -3.48,
-   "Sirius": -113.48,
+   "Sirius": -155.25,
    "Rasalhague": -7.58,
    "Kochab": -39.54
   },
@@ -254,7 +254,7 @@
    "d": "2026-11-24",
    "Eltanin": 0.0,
    "Mira": 1.15,
-   "Sirius": -150.56,
+   "Sirius": -149.54,
    "Rasalhague": 2.0,
    "Kochab": 0.78
   },
@@ -276,7 +276,7 @@
    "d": "2026-11-27",
    "Eltanin": 3.32,
    "Mira": -0.37,
-   "Sirius": -99.89,
+   "Sirius": -104.48,
    "Rasalhague": 3.37,
    "Kochab": 13.25
   },
@@ -295,14 +295,14 @@
    "d": "2026-11-30",
    "Eltanin": -4.72,
    "Mira": -0.8,
-   "Sirius": -269.6,
+   "Sirius": -341.16,
    "Kochab": -13.37
   },
   {
    "d": "2026-12-01",
    "Eltanin": 0.0,
    "Mira": 0.87,
-   "Sirius": -310.94,
+   "Sirius": -338.6,
    "Rasalhague": -0.65,
    "Kochab": -4.9
   },
@@ -317,7 +317,7 @@
    "d": "2026-12-03",
    "Eltanin": -0.9,
    "Mira": -5.9,
-   "Sirius": -374.68,
+   "Sirius": -378.24,
    "Rasalhague": -8.77,
    "Kochab": -28.05
   },
@@ -325,7 +325,7 @@
    "d": "2026-12-04",
    "Eltanin": 0.0,
    "Mira": 0.78,
-   "Sirius": -372.58,
+   "Sirius": -380.94,
    "Rasalhague": -26.92,
    "Kochab": -10.17
   },
@@ -341,21 +341,21 @@
    "d": "2026-12-06",
    "Eltanin": 0.0,
    "Mira": -0.47,
-   "Sirius": -161.78,
+   "Sirius": -162.59,
    "Kochab": 26.8
   },
   {
    "d": "2026-12-07",
    "Eltanin": -1.49,
    "Mira": 0.0,
-   "Sirius": -250.73,
+   "Sirius": -251.24,
    "Kochab": -9.87
   },
   {
    "d": "2026-12-08",
    "Eltanin": 0.0,
    "Mira": 1.06,
-   "Sirius": -412.29,
+   "Sirius": -418.32,
    "Rasalhague": -1.45,
    "Kochab": -4.43
   },
@@ -395,28 +395,28 @@
    "d": "2026-12-14",
    "Eltanin": 0.0,
    "Mira": 0.0,
-   "Sirius": -267.91,
+   "Sirius": -272.32,
    "Kochab": 17.68
   },
   {
    "d": "2026-12-15",
    "Eltanin": 0.0,
    "Mira": 0.4,
-   "Sirius": -258.0,
+   "Sirius": -275.19,
    "Kochab": -3.14
   },
   {
    "d": "2026-12-16",
    "Eltanin": -0.02,
    "Mira": 0.0,
-   "Sirius": -93.76,
+   "Sirius": -94.23,
    "Kochab": -18.59
   },
   {
    "d": "2026-12-17",
    "Eltanin": -0.56,
    "Mira": 0.41,
-   "Sirius": -149.66,
+   "Sirius": -150.94,
    "Kochab": 14.4
   },
   {
@@ -438,7 +438,7 @@
   {
    "d": "2026-12-21",
    "Eltanin": 0.0,
-   "Sirius": -74.5,
+   "Sirius": -80.75,
    "Rasalhague": -12.49,
    "Kochab": -14.02
   },
@@ -446,7 +446,7 @@
    "d": "2026-12-22",
    "Eltanin": -1.37,
    "Mira": 4.99,
-   "Sirius": -205.42,
+   "Sirius": -210.09,
    "Rasalhague": 1.95,
    "Kochab": 12.54
   },
@@ -454,7 +454,7 @@
    "d": "2026-12-23",
    "Eltanin": 0.0,
    "Mira": -6.79,
-   "Sirius": -296.24,
+   "Sirius": -313.67,
    "Kochab": -20.2
   },
   {
@@ -481,7 +481,7 @@
   {
    "d": "2026-12-27",
    "Eltanin": 0.0,
-   "Mira": 0.69,
+   "Mira": 1.11,
    "Kochab": -12.34
   }
  ],
@@ -14391,6 +14391,16 @@
    "Zosma": 0.0,
    "Regulus": 1.25,
    "Rasalhague": -117.41,
+   "Kochab": -299.94
+  },
+  {
+   "t": "2026-12-27T18:07:52Z",
+   "Eltanin": -8.92,
+   "Mira": -19.1,
+   "Sirius": -8051.62,
+   "Zosma": 0.0,
+   "Regulus": 1.25,
+   "Rasalhague": -116.99,
    "Kochab": -299.94
   }
  ]
