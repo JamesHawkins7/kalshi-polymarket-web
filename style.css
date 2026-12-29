@@ -87,3 +87,7 @@ footer p { margin: 0 0 6px; }
 
 .retired summary { cursor: pointer; font-weight: 600; font-size: 1.05rem; padding: 4px 0; }
 .retired .hint { margin: 6px 0 10px; }
+.pill.paused { color: var(--text); border: 1px solid var(--line); }
+.quality { margin: 6px 8px; padding-left: 18px; }
+.quality li { margin: 4px 0; }
+.tile .v { font-size: 21px; white-space: nowrap; }
