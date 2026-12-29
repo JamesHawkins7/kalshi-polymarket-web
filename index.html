@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Paper Trading Results</title>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <main>
@@ -133,12 +133,20 @@
     </div>
   </section>
 
+  <section id="quality-section" hidden>
+    <div class="head">
+      <h2>How far to trust these numbers</h2>
+      <p class="hint">Every paper trade is checked against the exchange's own trade and settlement records.</p>
+    </div>
+    <div class="panel"><ul id="quality" class="quality"></ul></div>
+  </section>
+
   <footer>
     <p id="note"></p>
     <p>Win rate counts winning and losing closed trades and leaves out breakeven ones. Profit factor is gross wins divided by gross losses. The page refreshes itself every 5 minutes, and new numbers arrive hourly.</p>
   </footer>
 </main>
 <div id="tip" class="tip" hidden></div>
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

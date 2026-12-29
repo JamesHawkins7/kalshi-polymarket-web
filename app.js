@@ -205,6 +205,7 @@
     var isRetired = function (s) { return s.status === "retired"; };
     var active = strategies.filter(function (s) { return !isRetired(s); });
     var retired = strategies.filter(isRetired);
+    var trading = active.filter(function (s) { return s.status !== "paused"; });
     var activeLabels = active.map(function (s) { return s.label; });
 
     document.getElementById("meta").textContent = "Since " + fmtTime(Date.parse(d.period_start)) + " · updated " + fmtTime(Date.parse(d.updated));
@@ -216,7 +217,7 @@
     var pnl = sum("pnl"), realized = sum("realized"), unreal = sum("unrealized");
     var maxDD = maxDrawdown(total);
     var tiles = clear("tiles");
-    [["Total P&L", usd(pnl, true), cls(pnl), active.filter(function (s) { return s.pnl > 0; }).length + " of " + active.length + " active strategies up"],
+    [["Total P&L", usd(pnl, true), cls(pnl), trading.length + " of " + strategies.length + " strategies still trading"],
      ["Realized", usd(realized, true), cls(realized), closed + " closed trades"],
      ["Open positions", usd(unreal, true), cls(unreal), sum("open") + " open now"],
      ["Win rate", pct(wins + losses ? wins / (wins + losses) : null), "", wins + " won · " + losses + " lost"],
@@ -239,7 +240,9 @@
     active.slice().sort(function (a, b) { return b.pnl - a.pnl; }).forEach(function (s) {
       var c = setColor(el("article", { "class": "card" }), colorOf[s.label]);
       var r1 = el("div", { "class": "row" });
-      r1.appendChild(el("span", { "class": "name" }, s.label));
+      var nm = el("span", { "class": "name" }, s.label + " ");
+      if (s.status === "paused") nm.appendChild(el("span", { "class": "pill paused", title: "Opens nothing new. Its past trades still count." }, "paused"));
+      r1.appendChild(nm);
       r1.appendChild(el("span", { "class": "pill" }, s.open + " open · " + s.closed + " closed"));
       c.appendChild(r1);
       var r2 = el("div", { "class": "row" });
@@ -332,6 +335,20 @@
         .forEach(function (v) { tr.appendChild(el("td", { "class": "num " + v[1] }, v[0])); });
       rBody.appendChild(tr);
     });
+
+    // how the numbers were checked, what is left out, and corrections to the past
+    var q = d.quality, ql = clear("quality");
+    document.getElementById("quality-section").hidden = !q;
+    if (q) {
+      var n = function (x) { return Number(x).toLocaleString("en-US"); };
+      var lines = [];
+      if (q.checked_at) lines.push(n(q.checked) + " of " + n(q.trades) + " trades have been checked, last on " + fmtTime(Date.parse(q.checked_at)) + ".");
+      if (q.unverified) lines.push(n(q.unverified) + " of them could not be confirmed, because the exchange keeps no record of the price at that moment. They count in the results.");
+      lines.push(q.left_out ? n(q.left_out) + (q.left_out === 1 ? " trade failed its check and is" : " trades failed their check and are") + " left out of the results." : "No trade is left out.");
+      if (q.stops_48h != null) lines.push(q.stops_48h ? "The recorder stopped unexpectedly " + n(q.stops_48h) + (q.stops_48h === 1 ? " time" : " times") + " in the last 48 hours, so trades may be missing." : "The recorder had no unexpected stops in the last 48 hours.");
+      (d.corrections || []).forEach(function (c) { lines.push("Correction on " + fmtDay(c.d) + ": " + usd(c.amount, true) + ". " + c.why); });
+      lines.forEach(function (t) { ql.appendChild(el("li", null, t)); });
+    }
 
     // expected value of open positions (model estimate, kept apart from P&L)
     var ev = d.expected || [], evBody = document.querySelector("#evtable tbody");
