@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-02T00:07:52Z",
+ "updated": "2027-01-02T01:05:13Z",
  "period_start": "2026-11-07T21:07:31Z",
  "note": "Paper trading only. Hypothetical P&L in USD since the ledgers were last reset.",
  "quality": {
-  "checked_at": "2027-01-02T00:05:51Z",
+  "checked_at": "2027-01-02T00:51:51Z",
   "trades": 6106,
   "checked": 6106,
   "unverified": 170,
@@ -74,6 +74,25 @@
    "avg_win": 1.24,
    "avg_loss": -1.38,
    "profit_factor": 0.85
+  },
+  {
+   "label": "Ouroboros",
+   "status": "active",
+   "left_out": 0,
+   "unverified": 0,
+   "pnl": 0.0,
+   "realized": 0,
+   "unrealized": 0.0,
+   "open": 0,
+   "closed": 0,
+   "wins": 0,
+   "losses": 0,
+   "flat": 0,
+   "win_rate": null,
+   "avg_trade": null,
+   "avg_win": null,
+   "avg_loss": null,
+   "profit_factor": null
   },
   {
    "label": "Rasalhague",
@@ -13804,6 +13823,17 @@
    "Regulus": 2.43,
    "Rasalhague": -117.32,
    "Kochab": -292.43
+  },
+  {
+   "t": "2027-01-02T01:05:13Z",
+   "Eltanin": -8.92,
+   "Mira": -19.1,
+   "Sirius": -8155.49,
+   "Zosma": 0.0,
+   "Regulus": 2.43,
+   "Rasalhague": -117.32,
+   "Kochab": -292.43,
+   "Ouroboros": 0.0
   }
  ]
 }
