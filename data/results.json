@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-02T15:07:53Z",
+ "updated": "2027-01-02T16:07:52Z",
  "period_start": "2026-11-07T21:07:31Z",
  "note": "Paper trading only. Hypothetical P&L in USD since the ledgers were last reset.",
  "quality": {
-  "checked_at": "2027-01-02T15:00:52Z",
-  "trades": 7208,
-  "checked": 7208,
+  "checked_at": "2027-01-02T16:04:51Z",
+  "trades": 7235,
+  "checked": 7235,
   "unverified": 170,
   "left_out": 3,
   "stops_48h": 0
@@ -23,19 +23,19 @@
    "status": "active",
    "left_out": 0,
    "unverified": 0,
-   "pnl": -176.2,
-   "realized": -176.2,
-   "unrealized": -0.0,
-   "open": 0,
-   "closed": 270,
-   "wins": 258,
-   "losses": 12,
+   "pnl": -284.42,
+   "realized": -284.42,
+   "unrealized": 0.0,
+   "open": 16,
+   "closed": 281,
+   "wins": 265,
+   "losses": 16,
    "flat": 0,
-   "win_rate": 0.9556,
-   "avg_trade": -0.65,
-   "avg_win": 1.55,
-   "avg_loss": -47.94,
-   "profit_factor": 0.69
+   "win_rate": 0.9431,
+   "avg_trade": -1.01,
+   "avg_win": 1.54,
+   "avg_loss": -43.31,
+   "profit_factor": 0.59
   },
   {
    "label": "Eltanin",
@@ -140,7 +140,7 @@
    "pnl": 0.0,
    "realized": 0,
    "unrealized": 0.0,
-   "open": 2,
+   "open": 3,
    "closed": 0,
    "wins": 0,
    "losses": 0,
@@ -156,9 +156,9 @@
    "status": "paused",
    "left_out": 0,
    "unverified": 0,
-   "pnl": -117.12,
+   "pnl": -117.07,
    "realized": -112.83,
-   "unrealized": -4.3,
+   "unrealized": -4.24,
    "open": 3,
    "closed": 31,
    "wins": 5,
@@ -705,7 +705,7 @@
   },
   {
    "d": "2027-01-02",
-   "Avior": 25.04
+   "Avior": -83.18
   }
  ],
  "history": [
@@ -14202,6 +14202,20 @@
    "Kochab": -292.43,
    "Ouroboros": 0.0,
    "Avior": -176.2,
+   "Megrez": -628.05,
+   "Mintaka": -30.71
+  },
+  {
+   "t": "2027-01-02T16:07:52Z",
+   "Eltanin": -8.92,
+   "Mira": -19.1,
+   "Sirius": -8155.49,
+   "Zosma": 0.0,
+   "Regulus": 2.43,
+   "Rasalhague": -117.07,
+   "Kochab": -292.43,
+   "Ouroboros": 0.0,
+   "Avior": -284.42,
    "Megrez": -628.05,
    "Mintaka": -30.71
   }
