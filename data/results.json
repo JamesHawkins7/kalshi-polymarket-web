@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:05:13Z",
+ "updated": "2027-01-02T01:07:52Z",
  "period_start": "2026-11-07T21:07:31Z",
  "note": "Paper trading only. Hypothetical P&L in USD since the ledgers were last reset.",
  "quality": {
@@ -13826,6 +13826,17 @@
   },
   {
    "t": "2027-01-02T01:05:13Z",
+   "Eltanin": -8.92,
+   "Mira": -19.1,
+   "Sirius": -8155.49,
+   "Zosma": 0.0,
+   "Regulus": 2.43,
+   "Rasalhague": -117.32,
+   "Kochab": -292.43,
+   "Ouroboros": 0.0
+  },
+  {
+   "t": "2027-01-02T01:07:52Z",
    "Eltanin": -8.92,
    "Mira": -19.1,
    "Sirius": -8155.49,
